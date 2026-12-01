@@ -11,7 +11,7 @@ function App() {
         </p>
         <a
           className="App-link"
-          href="https://www.bentleymotors.com/en.html"
+          href="https://www.lamborghini.com/en-en"
           target="_blank"
           rel="noopener noreferrer"
         >
