@@ -15,7 +15,7 @@ function App() {
           target="_blank"
           rel="noopener noreferrer"
         >
-            Amit chauhan 
+             This car's site 
         </a>
       </header>
     </div>
